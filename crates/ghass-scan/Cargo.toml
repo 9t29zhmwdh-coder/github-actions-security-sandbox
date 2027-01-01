@@ -7,5 +7,5 @@ edition.workspace = true
 ghass-core = { path = "../ghass-core" }
 serde_yaml = "0.9"
 anyhow = "1"
-walkdir = "2"
+walkdir = "3"
 chrono = { version = "0.4", features = ["serde"] }
